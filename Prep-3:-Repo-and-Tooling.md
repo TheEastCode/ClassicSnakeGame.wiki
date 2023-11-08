@@ -14,7 +14,7 @@
 
 * Main
 * Testing Branch - Beta-Snake
-* Team Branches 
+* Team Branches (PR to Beta-Snake Branch)
   -SGJ
   -FAT
   -EY
