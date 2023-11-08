@@ -2,6 +2,9 @@
 ## Name of Project
 **Project Name:** Classic Snake Game
 
+## Team Members:
+Latherio Kidd, Ekow Yawson, Stephanie G. Johnson, Felix Taveras, David Grier
+
 ## Summary of Idea
 
 **Idea:** Our project aims to create a Classic Snake game using JavaScript. The game will feature a snake that grows in length as it consumes food and a simple grid-based playing area. Players will control the snake's direction, and the game's objective will be to eat as much food as possible without colliding with the walls or the snake's own tail. The game will keep score of player losses and wins. 
