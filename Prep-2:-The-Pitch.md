@@ -30,5 +30,3 @@
 - A clear explanation of the game rules and objectives for the audience.
 - Demonstrating the gameplay and features, including how to control the snake and increase the score.
 - A responsive design to ensure it works on different devices.
-
-References: https://www.youtube.com/watch?v=baBq5GAL0_U&t=242s
