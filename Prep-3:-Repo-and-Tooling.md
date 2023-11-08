@@ -24,6 +24,8 @@
 
 ### Apply any other relevant safeguards or processes that you mentioned in your Git Workflow from part 1 of your project planning.
 
+Our team is using Asana for project management, instead of Github projects. We've established our team account through Asana. We are currently outlining the components of our project, to determine the delegation structure. Once this structure is determined, we will list and assign the tasks in Asana, with corresponding deadlines and contingencies. 
+
 
 ### Create a basic README.md file within your repos that contains the names of all the members as well as a short description of the project.
 
