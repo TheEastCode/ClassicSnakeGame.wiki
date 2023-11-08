@@ -2,4 +2,4 @@ Welcome to the TheWalkingDevs wiki!
 
 ## Index 
 
-[Agreement](
+[Agreement](https://github.com/TheEastCode/TheWalkingDevs.wiki.git)
