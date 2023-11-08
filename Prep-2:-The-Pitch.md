@@ -1,8 +1,3 @@
-Create your Pitch
-
-Each pitch should contain the following information:
-
-Certainly! Here are your project details in markdown format:
 
 ## Name of Project
 **Project Name:** Classic Snake Game
