@@ -1,5 +1,7 @@
 ## Repo Structure 
 
+### Team Members: Latherio Kidd, Ekow Yawson, Stephanie G. Johnson, Felix Taveras, David Grier
+
 ### Lock down your main branch. Set a restriction on your main branch that PR’s must be approved by someone other than the PR owner before it can get merged.
 
 * **Require a pull request before merging** - When enabled, all commits must be made to a non-protected branch and submitted via a pull request before they can be merged into a branch that matches this rule.
