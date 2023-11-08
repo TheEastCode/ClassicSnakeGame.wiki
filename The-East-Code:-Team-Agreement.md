@@ -50,4 +50,4 @@
 - **Falling Behind:**
   - Adjust weekend hours.
 - **After-Hours and Weekends:**
-  - Via
+  - Via Slack and Asana
