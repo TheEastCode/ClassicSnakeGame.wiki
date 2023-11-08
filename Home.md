@@ -5,7 +5,7 @@ Welcome to the TheWalkingDevs wiki!
 ### Project Prep
 
 * [Prep 1: Agreement](https://github.com/TheEastCode/TheWalkingDevs/wiki/The-East-Code:-Team-Agreement)
-* [Prep 2]
+* [Prep 2: The Pitch](https://github.com/TheEastCode/TheWalkingDevs/wiki/Prep-2:-The-Pitch)
 * [Prep 3]
 * [Prep 4]
 
